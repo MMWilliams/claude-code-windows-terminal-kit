@@ -1,0 +1,18 @@
+# Backups the scripts create
+*.bak
+*.bak-*
+
+# Crash dumps
+*.dmp
+CrashDumps/
+
+# Local diagnostic output
+*.log
+diagnose-output*.txt
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
